@@ -1,5 +1,5 @@
 {
-  "androidCursor": 82,
+  "androidCursor": 90,
   "androidCountries": {
     "us": "2026-11-26T12:23:42.479Z",
     "tr": "2026-11-26T12:23:42.479Z",
@@ -83,14 +83,14 @@
     "ec": "2026-11-29T21:43:58.483Z",
     "ee": "2026-11-29T21:43:58.483Z",
     "eg": "2026-11-29T21:43:58.483Z",
-    "eh": "2026-11-19T12:58:30.875Z",
-    "er": "2026-11-19T12:58:30.875Z",
-    "es": "2026-11-19T21:28:31.642Z",
-    "et": "2026-11-19T21:28:31.642Z",
-    "fi": "2026-11-19T21:28:31.642Z",
-    "fj": "2026-11-19T21:28:31.642Z",
-    "fk": "2026-11-19T21:28:31.642Z",
-    "fm": "2026-11-19T21:28:31.642Z",
+    "eh": "2026-11-30T03:24:38.288Z",
+    "er": "2026-11-30T03:24:38.288Z",
+    "es": "2026-11-30T03:24:38.288Z",
+    "et": "2026-11-30T03:24:38.288Z",
+    "fi": "2026-11-30T03:24:38.288Z",
+    "fj": "2026-11-30T03:24:38.288Z",
+    "fk": "2026-11-30T03:24:38.288Z",
+    "fm": "2026-11-30T03:24:38.288Z",
     "fo": "2026-11-19T21:28:31.642Z",
     "ga": "2026-11-19T21:28:31.642Z",
     "gd": "2026-11-20T03:08:53.447Z",
@@ -252,806 +252,6 @@
     "kp": "2026-11-21T17:27:45.440Z"
   },
   "pending": [
-    {
-      "appId": "com.tersus.energy",
-      "country": "ru",
-      "key": "com.tersus.energy:ru"
-    },
-    {
-      "appId": "de.termax.app",
-      "country": "ru",
-      "key": "de.termax.app:ru"
-    },
-    {
-      "appId": "com.instagram.barcelona",
-      "country": "ru",
-      "key": "com.instagram.barcelona:ru"
-    },
-    {
-      "appId": "com.wa.idle.mentalhospital",
-      "country": "ru",
-      "key": "com.wa.idle.mentalhospital:ru"
-    },
-    {
-      "appId": "com.RadwarStudios.HospitalTycoon",
-      "country": "ru",
-      "key": "com.RadwarStudios.HospitalTycoon:ru"
-    },
-    {
-      "appId": "com.codigames.university.empire.idle.tycoon",
-      "country": "ru",
-      "key": "com.codigames.university.empire.idle.tycoon:ru"
-    },
-    {
-      "appId": "com.igg.android.projectrc",
-      "country": "ru",
-      "key": "com.igg.android.projectrc:ru"
-    },
-    {
-      "appId": "com.idle.petdise.tycoon.pet.empire",
-      "country": "ru",
-      "key": "com.idle.petdise.tycoon.pet.empire:ru"
-    },
-    {
-      "appId": "com.nisabagames.aplomb",
-      "country": "ru",
-      "key": "com.nisabagames.aplomb:ru"
-    },
-    {
-      "appId": "balance.art.puzzle",
-      "country": "ru",
-      "key": "balance.art.puzzle:ru"
-    },
-    {
-      "appId": "com.permadi.hexagonCrushGame",
-      "country": "ru",
-      "key": "com.permadi.hexagonCrushGame:ru"
-    },
-    {
-      "appId": "com.dmg.findthebalance",
-      "country": "ru",
-      "key": "com.dmg.findthebalance:ru"
-    },
-    {
-      "appId": "com.assysto.android.plumb_bob_paid",
-      "country": "ru",
-      "key": "com.assysto.android.plumb_bob_paid:ru"
-    },
-    {
-      "appId": "com.parismitaglobalsolutions.arrowstitch",
-      "country": "ru",
-      "key": "com.parismitaglobalsolutions.arrowstitch:ru"
-    },
-    {
-      "appId": "com.kartega.cozystitch",
-      "country": "ru",
-      "key": "com.kartega.cozystitch:ru"
-    },
-    {
-      "appId": "com.esens.hanolssik",
-      "country": "ru",
-      "key": "com.esens.hanolssik:ru"
-    },
-    {
-      "appId": "com.nagix.yarnuntangle",
-      "country": "ru",
-      "key": "com.nagix.yarnuntangle:ru"
-    },
-    {
-      "appId": "cozy.lines.knit.yarn.shape.art",
-      "country": "ru",
-      "key": "cozy.lines.knit.yarn.shape.art:ru"
-    },
-    {
-      "appId": "com.kouiramina.axiscrush",
-      "country": "ru",
-      "key": "com.kouiramina.axiscrush:ru"
-    },
-    {
-      "appId": "com.axis.game",
-      "country": "ru",
-      "key": "com.axis.game:ru"
-    },
-    {
-      "appId": "org.axisassistant.mobile",
-      "country": "ru",
-      "key": "org.axisassistant.mobile:ru"
-    },
-    {
-      "appId": "life.axis",
-      "country": "ru",
-      "key": "life.axis:ru"
-    },
-    {
-      "appId": "com.awesomepiece.axisblade",
-      "country": "ru",
-      "key": "com.awesomepiece.axisblade:ru"
-    },
-    {
-      "appId": "com.toonmetal.blasttogether",
-      "country": "ru",
-      "key": "com.toonmetal.blasttogether:ru"
-    },
-    {
-      "appId": "com.tblockduel.game",
-      "country": "ru",
-      "key": "com.tblockduel.game:ru"
-    },
-    {
-      "appId": "tev.dating.helper",
-      "country": "ru",
-      "key": "tev.dating.helper:ru"
-    },
-    {
-      "appId": "com.age.softcookie.blokusking.puzzle.google",
-      "country": "ru",
-      "key": "com.age.softcookie.blokusking.puzzle.google:ru"
-    },
-    {
-      "appId": "games.blockheads.sudoku.puzzle.match.bombayplay",
-      "country": "ru",
-      "key": "games.blockheads.sudoku.puzzle.match.bombayplay:ru"
-    },
-    {
-      "appId": "com.ordinaryjoy.block",
-      "country": "ru",
-      "key": "com.ordinaryjoy.block:ru"
-    },
-    {
-      "appId": "com.robtasker.dailyblock",
-      "country": "ru",
-      "key": "com.robtasker.dailyblock:ru"
-    },
-    {
-      "appId": "tr.com.playin.bloxie",
-      "country": "ru",
-      "key": "tr.com.playin.bloxie:ru"
-    },
-    {
-      "appId": "com.magstudios.blockpuzzle",
-      "country": "ru",
-      "key": "com.magstudios.blockpuzzle:ru"
-    },
-    {
-      "appId": "tetris.blockpuzzle.wood.sudoku",
-      "country": "ru",
-      "key": "tetris.blockpuzzle.wood.sudoku:ru"
-    },
-    {
-      "appId": "com.higame.par.bubble.tea",
-      "country": "ru",
-      "key": "com.higame.par.bubble.tea:ru"
-    },
-    {
-      "appId": "com.btech.cafe.boba",
-      "country": "ru",
-      "key": "com.btech.cafe.boba:ru"
-    },
-    {
-      "appId": "com.alaeat.customer.android.bobabes",
-      "country": "ru",
-      "key": "com.alaeat.customer.android.bobabes:ru"
-    },
-    {
-      "appId": "com.cfs.ggs.boss.stickman",
-      "country": "ru",
-      "key": "com.cfs.ggs.boss.stickman:ru"
-    },
-    {
-      "appId": "com.abi.colony.flow",
-      "country": "ru",
-      "key": "com.abi.colony.flow:ru"
-    },
-    {
-      "appId": "com.q1.breakbricks",
-      "country": "ru",
-      "key": "com.q1.breakbricks:ru"
-    },
-    {
-      "appId": "com.fujicubesoft.ManyBricksBreaker",
-      "country": "ru",
-      "key": "com.fujicubesoft.ManyBricksBreaker:ru"
-    },
-    {
-      "appId": "com.mobirix.nonstop",
-      "country": "ru",
-      "key": "com.mobirix.nonstop:ru"
-    },
-    {
-      "appId": "com.elbylabs.brickbreakerrestructured",
-      "country": "ru",
-      "key": "com.elbylabs.brickbreakerrestructured:ru"
-    },
-    {
-      "appId": "com.painone7.SmashBrick2",
-      "country": "ru",
-      "key": "com.painone7.SmashBrick2:ru"
-    },
-    {
-      "appId": "com.catzipgame.app",
-      "country": "ru",
-      "key": "com.catzipgame.app:ru"
-    },
-    {
-      "appId": "com.zipcat.puzzle",
-      "country": "ru",
-      "key": "com.zipcat.puzzle:ru"
-    },
-    {
-      "appId": "gg.sunday.catescape",
-      "country": "ru",
-      "key": "gg.sunday.catescape:ru"
-    },
-    {
-      "appId": "com.androbeings.kitty.zipper.lock.screen.free",
-      "country": "ru",
-      "key": "com.androbeings.kitty.zipper.lock.screen.free:ru"
-    },
-    {
-      "appId": "ru.zdevs.zarchiver",
-      "country": "ru",
-      "key": "ru.zdevs.zarchiver:ru"
-    },
-    {
-      "appId": "pt.cosmicode.guessup",
-      "country": "ru",
-      "key": "pt.cosmicode.guessup:ru"
-    },
-    {
-      "appId": "net.artgamestudio.charadesapp",
-      "country": "ru",
-      "key": "net.artgamestudio.charadesapp:ru"
-    },
-    {
-      "appId": "io.smakapps.guessly",
-      "country": "ru",
-      "key": "io.smakapps.guessly:ru"
-    },
-    {
-      "appId": "com.simplegame.headsupteen",
-      "country": "ru",
-      "key": "com.simplegame.headsupteen:ru"
-    },
-    {
-      "appId": "com.yangmeistudios.charades",
-      "country": "ru",
-      "key": "com.yangmeistudios.charades:ru"
-    },
-    {
-      "appId": "com.dts.freefireth",
-      "country": "sj",
-      "key": "com.dts.freefireth:sj"
-    },
-    {
-      "appId": "com.mobile.legends",
-      "country": "sj",
-      "key": "com.mobile.legends:sj"
-    },
-    {
-      "appId": "com.generagames.resistance",
-      "country": "sj",
-      "key": "com.generagames.resistance:sj"
-    },
-    {
-      "appId": "com.dts.freefiremax",
-      "country": "sj",
-      "key": "com.dts.freefiremax:sj"
-    },
-    {
-      "appId": "com.epicgames.fortnite",
-      "country": "sj",
-      "key": "com.epicgames.fortnite:sj"
-    },
-    {
-      "appId": "com.nekki.shadowfightarena",
-      "country": "sj",
-      "key": "com.nekki.shadowfightarena:sj"
-    },
-    {
-      "appId": "com.gameloft.android.ANMP.GloftM5HM",
-      "country": "sj",
-      "key": "com.gameloft.android.ANMP.GloftM5HM:sj"
-    },
-    {
-      "appId": "com.nekki.shadowfight3",
-      "country": "sj",
-      "key": "com.nekki.shadowfight3:sj"
-    },
-    {
-      "appId": "com.proximabeta.mf.uamo",
-      "country": "sj",
-      "key": "com.proximabeta.mf.uamo:sj"
-    },
-    {
-      "appId": "com.tencent.ig",
-      "country": "sj",
-      "key": "com.tencent.ig:sj"
-    },
-    {
-      "appId": "com.pubg.newstate",
-      "country": "sj",
-      "key": "com.pubg.newstate:sj"
-    },
-    {
-      "appId": "com.roblox.client",
-      "country": "sj",
-      "key": "com.roblox.client:sj"
-    },
-    {
-      "appId": "net.wargaming.wot.blitz",
-      "country": "sj",
-      "key": "net.wargaming.wot.blitz:sj"
-    },
-    {
-      "appId": "com.activision.callofduty.shooter",
-      "country": "sj",
-      "key": "com.activision.callofduty.shooter:sj"
-    },
-    {
-      "appId": "com.gameloft.android.ANMP.GloftFWHM",
-      "country": "sj",
-      "key": "com.gameloft.android.ANMP.GloftFWHM:sj"
-    },
-    {
-      "appId": "com.starplay.spider.fighter.openworld",
-      "country": "sj",
-      "key": "com.starplay.spider.fighter.openworld:sj"
-    },
-    {
-      "appId": "com.AlfaBravo.CombatMaster",
-      "country": "sj",
-      "key": "com.AlfaBravo.CombatMaster:sj"
-    },
-    {
-      "appId": "com.gameloft.android.ANMP.GloftOLHM",
-      "country": "sj",
-      "key": "com.gameloft.android.ANMP.GloftOLHM:sj"
-    },
-    {
-      "appId": "com.axlebolt.standoff2",
-      "country": "sj",
-      "key": "com.axlebolt.standoff2:sj"
-    },
-    {
-      "appId": "com.gamedevltd.wwh",
-      "country": "sj",
-      "key": "com.gamedevltd.wwh:sj"
-    },
-    {
-      "appId": "com.madfingergames.deadtrigger2",
-      "country": "sj",
-      "key": "com.madfingergames.deadtrigger2:sj"
-    },
-    {
-      "appId": "com.supercell.brawlstars",
-      "country": "sj",
-      "key": "com.supercell.brawlstars:sj"
-    },
-    {
-      "appId": "com.kitkagames.fallbuddies",
-      "country": "sj",
-      "key": "com.kitkagames.fallbuddies:sj"
-    },
-    {
-      "appId": "com.edkongames.mobs",
-      "country": "sj",
-      "key": "com.edkongames.mobs:sj"
-    },
-    {
-      "appId": "com.miHoYo.GenshinImpact",
-      "country": "sj",
-      "key": "com.miHoYo.GenshinImpact:sj"
-    },
-    {
-      "appId": "com.supercell.clashofclans",
-      "country": "sj",
-      "key": "com.supercell.clashofclans:sj"
-    },
-    {
-      "appId": "com.firsttouchgames.dls7",
-      "country": "sj",
-      "key": "com.firsttouchgames.dls7:sj"
-    },
-    {
-      "appId": "com.supercell.clashroyale",
-      "country": "sj",
-      "key": "com.supercell.clashroyale:sj"
-    },
-    {
-      "appId": "com.imangi.templerun2",
-      "country": "sj",
-      "key": "com.imangi.templerun2:sj"
-    },
-    {
-      "appId": "com.kabam.marvelbattle",
-      "country": "sj",
-      "key": "com.kabam.marvelbattle:sj"
-    },
-    {
-      "appId": "com.gameloft.android.ANMP.GloftA8HM",
-      "country": "sk",
-      "key": "com.gameloft.android.ANMP.GloftA8HM:sk"
-    },
-    {
-      "appId": "com.gameloft.android.ANMP.GloftA9HM",
-      "country": "sk",
-      "key": "com.gameloft.android.ANMP.GloftA9HM:sk"
-    },
-    {
-      "appId": "com.naturalmotion.customstreetracer2",
-      "country": "sk",
-      "key": "com.naturalmotion.customstreetracer2:sk"
-    },
-    {
-      "appId": "com.ea.game.nfs14_row",
-      "country": "sk",
-      "key": "com.ea.game.nfs14_row:sk"
-    },
-    {
-      "appId": "com.easygames.race",
-      "country": "sk",
-      "key": "com.easygames.race:sk"
-    },
-    {
-      "appId": "com.fingersoft.hillclimb",
-      "country": "sk",
-      "key": "com.fingersoft.hillclimb:sk"
-    },
-    {
-      "appId": "com.fingersoft.hcr2",
-      "country": "sk",
-      "key": "com.fingersoft.hcr2:sk"
-    },
-    {
-      "appId": "com.skgames.trafficrider",
-      "country": "sk",
-      "key": "com.skgames.trafficrider:sk"
-    },
-    {
-      "appId": "com.hutchgames.formularacing",
-      "country": "sk",
-      "key": "com.hutchgames.formularacing:sk"
-    },
-    {
-      "appId": "com.netease.dfjsna",
-      "country": "sk",
-      "key": "com.netease.dfjsna:sk"
-    },
-    {
-      "appId": "com.vectorunit.cobalt.googleplay",
-      "country": "sk",
-      "key": "com.vectorunit.cobalt.googleplay:sk"
-    },
-    {
-      "appId": "com.CarXTech.highWay",
-      "country": "sk",
-      "key": "com.CarXTech.highWay:sk"
-    },
-    {
-      "appId": "com.skgames.trafficracer",
-      "country": "sk",
-      "key": "com.skgames.trafficracer:sk"
-    },
-    {
-      "appId": "com.chennaigames.mrracer.premium",
-      "country": "sk",
-      "key": "com.chennaigames.mrracer.premium:sk"
-    },
-    {
-      "appId": "com.nintendo.zaka",
-      "country": "sk",
-      "key": "com.nintendo.zaka:sk"
-    },
-    {
-      "appId": "com.budgestudios.googleplay.HotWheelsUnlimited",
-      "country": "sk",
-      "key": "com.budgestudios.googleplay.HotWheelsUnlimited:sk"
-    },
-    {
-      "appId": "com.carxtech.carxdr2",
-      "country": "sk",
-      "key": "com.carxtech.carxdr2:sk"
-    },
-    {
-      "appId": "com.sega.sprint",
-      "country": "sk",
-      "key": "com.sega.sprint:sk"
-    },
-    {
-      "appId": "com.gameloft.anmp.disney.speedstorm",
-      "country": "sk",
-      "key": "com.gameloft.anmp.disney.speedstorm:sk"
-    },
-    {
-      "appId": "com.topfreegames.bikeracefreeworld",
-      "country": "sk",
-      "key": "com.topfreegames.bikeracefreeworld:sk"
-    },
-    {
-      "appId": "com.netease.racerna",
-      "country": "sk",
-      "key": "com.netease.racerna:sk"
-    },
-    {
-      "appId": "com.dirtybit.fire",
-      "country": "sk",
-      "key": "com.dirtybit.fire:sk"
-    },
-    {
-      "appId": "com.imayi.racinggames",
-      "country": "sk",
-      "key": "com.imayi.racinggames:sk"
-    },
-    {
-      "appId": "com.tiramisu.driftmax2",
-      "country": "sk",
-      "key": "com.tiramisu.driftmax2:sk"
-    },
-    {
-      "appId": "com.StudioFurukawa.PixelCarRacer",
-      "country": "sk",
-      "key": "com.StudioFurukawa.PixelCarRacer:sk"
-    },
-    {
-      "appId": "com.pixeldev.APEXRacers",
-      "country": "sk",
-      "key": "com.pixeldev.APEXRacers:sk"
-    },
-    {
-      "appId": "com.pocketchamps.game",
-      "country": "sk",
-      "key": "com.pocketchamps.game:sk"
-    },
-    {
-      "appId": "com.playsportgames.mmm2023",
-      "country": "sk",
-      "key": "com.playsportgames.mmm2023:sk"
-    },
-    {
-      "appId": "com.budgestudios.googleplay.BudgeRacing",
-      "country": "sk",
-      "key": "com.budgestudios.googleplay.BudgeRacing:sk"
-    },
-    {
-      "appId": "com.dodreams.driveahead",
-      "country": "sk",
-      "key": "com.dodreams.driveahead:sk"
-    },
-    {
-      "appId": "com.imangi.templerun2",
-      "country": "sl",
-      "key": "com.imangi.templerun2:sl"
-    },
-    {
-      "appId": "com.miHoYo.GenshinImpact",
-      "country": "sl",
-      "key": "com.miHoYo.GenshinImpact:sl"
-    },
-    {
-      "appId": "com.dts.freefiremax",
-      "country": "sl",
-      "key": "com.dts.freefiremax:sl"
-    },
-    {
-      "appId": "com.mobile.legends",
-      "country": "sl",
-      "key": "com.mobile.legends:sl"
-    },
-    {
-      "appId": "com.roblox.client",
-      "country": "sl",
-      "key": "com.roblox.client:sl"
-    },
-    {
-      "appId": "com.tinyco.potter",
-      "country": "sl",
-      "key": "com.tinyco.potter:sl"
-    },
-    {
-      "appId": "com.dts.freefireth",
-      "country": "sl",
-      "key": "com.dts.freefireth:sl"
-    },
-    {
-      "appId": "puzzle.merge.adventure",
-      "country": "sl",
-      "key": "puzzle.merge.adventure:sl"
-    },
-    {
-      "appId": "com.tencent.ig",
-      "country": "sl",
-      "key": "com.tencent.ig:sl"
-    },
-    {
-      "appId": "com.direlight.grimvalor",
-      "country": "sl",
-      "key": "com.direlight.grimvalor:sl"
-    },
-    {
-      "appId": "com.battleon.aq3d",
-      "country": "sl",
-      "key": "com.battleon.aq3d:sl"
-    },
-    {
-      "appId": "com.theguligames.landsofadventure",
-      "country": "sl",
-      "key": "com.theguligames.landsofadventure:sl"
-    },
-    {
-      "appId": "com.tohsoft.arashi.ninja.shadow",
-      "country": "sl",
-      "key": "com.tohsoft.arashi.ninja.shadow:sl"
-    },
-    {
-      "appId": "com.volcanoforce.lost.global",
-      "country": "sl",
-      "key": "com.volcanoforce.lost.global:sl"
-    },
-    {
-      "appId": "com.heliogames.westland",
-      "country": "sl",
-      "key": "com.heliogames.westland:sl"
-    },
-    {
-      "appId": "com.kitkagames.fallbuddies",
-      "country": "sl",
-      "key": "com.kitkagames.fallbuddies:sl"
-    },
-    {
-      "appId": "com.dreamgames.royalmatch",
-      "country": "sl",
-      "key": "com.dreamgames.royalmatch:sl"
-    },
-    {
-      "appId": "com.rubygames.assassin",
-      "country": "sl",
-      "key": "com.rubygames.assassin:sl"
-    },
-    {
-      "appId": "com.nekki.shadowfight3",
-      "country": "sl",
-      "key": "com.nekki.shadowfight3:sl"
-    },
-    {
-      "appId": "com.haiku.adventure.escape.game.mystery.stories",
-      "country": "sl",
-      "key": "com.haiku.adventure.escape.game.mystery.stories:sl"
-    },
-    {
-      "appId": "com.kurogame.wutheringwaves.global",
-      "country": "sl",
-      "key": "com.kurogame.wutheringwaves.global:sl"
-    },
-    {
-      "appId": "com.kiloo.subwaysurf",
-      "country": "sl",
-      "key": "com.kiloo.subwaysurf:sl"
-    },
-    {
-      "appId": "com.gameloft.android.ANMP.GloftGGHM",
-      "country": "sl",
-      "key": "com.gameloft.android.ANMP.GloftGGHM:sl"
-    },
-    {
-      "appId": "com.netease.newspike",
-      "country": "sl",
-      "key": "com.netease.newspike:sl"
-    },
-    {
-      "appId": "com.epicgames.fortnite",
-      "country": "sl",
-      "key": "com.epicgames.fortnite:sl"
-    },
-    {
-      "appId": "com.imangi.templerun",
-      "country": "sl",
-      "key": "com.imangi.templerun:sl"
-    },
-    {
-      "appId": "com.nekki.shadowfightarena",
-      "country": "sl",
-      "key": "com.nekki.shadowfightarena:sl"
-    },
-    {
-      "appId": "com.turborocketgames.wildcraft",
-      "country": "sl",
-      "key": "com.turborocketgames.wildcraft:sl"
-    },
-    {
-      "appId": "com.playrix.manormatters",
-      "country": "sl",
-      "key": "com.playrix.manormatters:sl"
-    },
-    {
-      "appId": "com.os.space.force.galaxy.alien",
-      "country": "sm",
-      "key": "com.os.space.force.galaxy.alien:sm"
-    },
-    {
-      "appId": "com.halfbrick.fruitninjafree",
-      "country": "sm",
-      "key": "com.halfbrick.fruitninjafree:sm"
-    },
-    {
-      "appId": "com.os.airforce",
-      "country": "sm",
-      "key": "com.os.airforce:sm"
-    },
-    {
-      "appId": "com.fingersoft.hcr2",
-      "country": "sm",
-      "key": "com.fingersoft.hcr2:sm"
-    },
-    {
-      "appId": "com.sjkim.retroxel2",
-      "country": "sm",
-      "key": "com.sjkim.retroxel2:sm"
-    },
-    {
-      "appId": "com.biglime.cookingmadness",
-      "country": "sm",
-      "key": "com.biglime.cookingmadness:sm"
-    },
-    {
-      "appId": "com.robtopx.geometryjumplite",
-      "country": "sm",
-      "key": "com.robtopx.geometryjumplite:sm"
-    },
-    {
-      "appId": "com.kiloo.subwaysurf",
-      "country": "sm",
-      "key": "com.kiloo.subwaysurf:sm"
-    },
-    {
-      "appId": "rpg.arcade.space.shooter.dragon.wings",
-      "country": "sm",
-      "key": "rpg.arcade.space.shooter.dragon.wings:sm"
-    },
-    {
-      "appId": "bubbleshooter.orig",
-      "country": "sm",
-      "key": "bubbleshooter.orig:sm"
-    },
-    {
-      "appId": "com.Wind.wings.Space.Shooter",
-      "country": "sm",
-      "key": "com.Wind.wings.Space.Shooter:sm"
-    },
-    {
-      "appId": "com.playgendary.sportmasters",
-      "country": "sm",
-      "key": "com.playgendary.sportmasters:sm"
-    },
-    {
-      "appId": "com.ta.strike.ops",
-      "country": "sm",
-      "key": "com.ta.strike.ops:sm"
-    },
-    {
-      "appId": "com.game.space.shooter2",
-      "country": "sm",
-      "key": "com.game.space.shooter2:sm"
-    },
-    {
-      "appId": "com.youmusic.magictiles",
-      "country": "sm",
-      "key": "com.youmusic.magictiles:sm"
-    },
-    {
-      "appId": "com.gameloft.android.ANMP.GloftA8HM",
-      "country": "sm",
-      "key": "com.gameloft.android.ANMP.GloftA8HM:sm"
-    },
-    {
-      "appId": "com.amanotes.beathopper",
-      "country": "sm",
-      "key": "com.amanotes.beathopper:sm"
-    },
-    {
-      "appId": "games.vaveda.militaryoverturn",
-      "country": "sm",
-      "key": "games.vaveda.militaryoverturn:sm"
-    },
     {
       "appId": "com.rioo.runnersubway",
       "country": "sm",
@@ -63556,6 +62756,1326 @@
       "appId": "com.SantaFly.ChristmasAdventure",
       "country": "dj",
       "key": "com.SantaFly.ChristmasAdventure:dj"
+    },
+    {
+      "appId": "com.firsttouchgames.dls7",
+      "country": "eh",
+      "key": "com.firsttouchgames.dls7:eh"
+    },
+    {
+      "appId": "com.lunosoft.fruitsking",
+      "country": "eh",
+      "key": "com.lunosoft.fruitsking:eh"
+    },
+    {
+      "appId": "com.ea.gp.fifamobile",
+      "country": "eh",
+      "key": "com.ea.gp.fifamobile:eh"
+    },
+    {
+      "appId": "com.dts.freefireth",
+      "country": "eh",
+      "key": "com.dts.freefireth:eh"
+    },
+    {
+      "appId": "com.madovergames.BubbleShooterGames",
+      "country": "eh",
+      "key": "com.madovergames.BubbleShooterGames:eh"
+    },
+    {
+      "appId": "com.ludo.king",
+      "country": "eh",
+      "key": "com.ludo.king:eh"
+    },
+    {
+      "appId": "com.hutchgames.formularacing",
+      "country": "eh",
+      "key": "com.hutchgames.formularacing:eh"
+    },
+    {
+      "appId": "com.tocaboca.tocalifeworld",
+      "country": "eh",
+      "key": "com.tocaboca.tocalifeworld:eh"
+    },
+    {
+      "appId": "com.block.juggle",
+      "country": "eh",
+      "key": "com.block.juggle:eh"
+    },
+    {
+      "appId": "com.dreamgames.royalkingdom",
+      "country": "eh",
+      "key": "com.dreamgames.royalkingdom:eh"
+    },
+    {
+      "appId": "com.lunosoft.jewelrelics",
+      "country": "eh",
+      "key": "com.lunosoft.jewelrelics:eh"
+    },
+    {
+      "appId": "com.skgames.trafficrider",
+      "country": "eh",
+      "key": "com.skgames.trafficrider:eh"
+    },
+    {
+      "appId": "com.media720.games2020",
+      "country": "eh",
+      "key": "com.media720.games2020:eh"
+    },
+    {
+      "appId": "com.dreamgames.royalmatch",
+      "country": "eh",
+      "key": "com.dreamgames.royalmatch:eh"
+    },
+    {
+      "appId": "com.biglime.cookingmadness",
+      "country": "eh",
+      "key": "com.biglime.cookingmadness:eh"
+    },
+    {
+      "appId": "com.invinciblesstudioltd.soccermanager2025",
+      "country": "eh",
+      "key": "com.invinciblesstudioltd.soccermanager2025:eh"
+    },
+    {
+      "appId": "com.newgames.mind.braintest",
+      "country": "eh",
+      "key": "com.newgames.mind.braintest:eh"
+    },
+    {
+      "appId": "com.fingersoft.hcr2",
+      "country": "eh",
+      "key": "com.fingersoft.hcr2:eh"
+    },
+    {
+      "appId": "com.matteljv.uno",
+      "country": "eh",
+      "key": "com.matteljv.uno:eh"
+    },
+    {
+      "appId": "com.sybogames.subway.surfers.game",
+      "country": "eh",
+      "key": "com.sybogames.subway.surfers.game:eh"
+    },
+    {
+      "appId": "com.miniclip.eightballpool",
+      "country": "eh",
+      "key": "com.miniclip.eightballpool:eh"
+    },
+    {
+      "appId": "com.reliancegames.wwemayhem",
+      "country": "eh",
+      "key": "com.reliancegames.wwemayhem:eh"
+    },
+    {
+      "appId": "com.tfgco.games.sports.free.tennis.clash",
+      "country": "eh",
+      "key": "com.tfgco.games.sports.free.tennis.clash:eh"
+    },
+    {
+      "appId": "com.oakever.tiletrip",
+      "country": "eh",
+      "key": "com.oakever.tiletrip:eh"
+    },
+    {
+      "appId": "com.easybrain.jigsaw.puzzles",
+      "country": "er",
+      "key": "com.easybrain.jigsaw.puzzles:er"
+    },
+    {
+      "appId": "jigsaw.puzzle.free.games",
+      "country": "er",
+      "key": "jigsaw.puzzle.free.games:er"
+    },
+    {
+      "appId": "com.joycastle.mergematch",
+      "country": "er",
+      "key": "com.joycastle.mergematch:er"
+    },
+    {
+      "appId": "jigsaw.puzzle.game.banana",
+      "country": "er",
+      "key": "jigsaw.puzzle.game.banana:er"
+    },
+    {
+      "appId": "com.unicostudio.braintest",
+      "country": "er",
+      "key": "com.unicostudio.braintest:er"
+    },
+    {
+      "appId": "com.fanatee.keep",
+      "country": "er",
+      "key": "com.fanatee.keep:er"
+    },
+    {
+      "appId": "com.block.juggle",
+      "country": "er",
+      "key": "com.block.juggle:er"
+    },
+    {
+      "appId": "com.bandagames.mpuzzle.gp",
+      "country": "er",
+      "key": "com.bandagames.mpuzzle.gp:er"
+    },
+    {
+      "appId": "com.dreamgames.royalkingdom",
+      "country": "er",
+      "key": "com.dreamgames.royalkingdom:er"
+    },
+    {
+      "appId": "linkdesks.tile.match.fun",
+      "country": "er",
+      "key": "linkdesks.tile.match.fun:er"
+    },
+    {
+      "appId": "com.easybrain.arrow.puzzle.game",
+      "country": "er",
+      "key": "com.easybrain.arrow.puzzle.game:er"
+    },
+    {
+      "appId": "com.eggheadgames.lp",
+      "country": "er",
+      "key": "com.eggheadgames.lp:er"
+    },
+    {
+      "appId": "com.fugo.wow",
+      "country": "er",
+      "key": "com.fugo.wow:er"
+    },
+    {
+      "appId": "com.dreamgames.royalmatch",
+      "country": "er",
+      "key": "com.dreamgames.royalmatch:er"
+    },
+    {
+      "appId": "com.oakever.tiletrip",
+      "country": "er",
+      "key": "com.oakever.tiletrip:er"
+    },
+    {
+      "appId": "com.gamovation.tileclub",
+      "country": "er",
+      "key": "com.gamovation.tileclub:er"
+    },
+    {
+      "appId": "in.playsimple.jigsaw_puzzle",
+      "country": "er",
+      "key": "in.playsimple.jigsaw_puzzle:er"
+    },
+    {
+      "appId": "newspaper.games",
+      "country": "er",
+      "key": "newspaper.games:er"
+    },
+    {
+      "appId": "com.easybrain.art.puzzle",
+      "country": "er",
+      "key": "com.easybrain.art.puzzle:er"
+    },
+    {
+      "appId": "jp.co.goodroid.hyper.puzzle.arrows3dcubepuzzle",
+      "country": "er",
+      "key": "jp.co.goodroid.hyper.puzzle.arrows3dcubepuzzle:er"
+    },
+    {
+      "appId": "com.brain.crazy.joygame",
+      "country": "er",
+      "key": "com.brain.crazy.joygame:er"
+    },
+    {
+      "appId": "com.playrix.gardenscapes",
+      "country": "er",
+      "key": "com.playrix.gardenscapes:er"
+    },
+    {
+      "appId": "com.oakever.arrows",
+      "country": "er",
+      "key": "com.oakever.arrows:er"
+    },
+    {
+      "appId": "com.oakever.meowdoku",
+      "country": "er",
+      "key": "com.oakever.meowdoku:er"
+    },
+    {
+      "appId": "com.peoplefun.wordcross",
+      "country": "er",
+      "key": "com.peoplefun.wordcross:er"
+    },
+    {
+      "appId": "com.cedargames.tileclear",
+      "country": "er",
+      "key": "com.cedargames.tileclear:er"
+    },
+    {
+      "appId": "tek.games.net.jigsawpuzzle",
+      "country": "er",
+      "key": "tek.games.net.jigsawpuzzle:er"
+    },
+    {
+      "appId": "com.tile.home.match.puzzle.game",
+      "country": "er",
+      "key": "com.tile.home.match.puzzle.game:er"
+    },
+    {
+      "appId": "com.easybrain.block.puzzle.games",
+      "country": "er",
+      "key": "com.easybrain.block.puzzle.games:er"
+    },
+    {
+      "appId": "math.puzzle.games.crossmath.number.puzzles.free",
+      "country": "er",
+      "key": "math.puzzle.games.crossmath.number.puzzles.free:er"
+    },
+    {
+      "appId": "com.king.farmheroessaga",
+      "country": "es",
+      "key": "com.king.farmheroessaga:es"
+    },
+    {
+      "appId": "com.yalla.yallagames",
+      "country": "es",
+      "key": "com.yalla.yallagames:es"
+    },
+    {
+      "appId": "com.fatmerge.global",
+      "country": "es",
+      "key": "com.fatmerge.global:es"
+    },
+    {
+      "appId": "io.randomco.travel",
+      "country": "es",
+      "key": "io.randomco.travel:es"
+    },
+    {
+      "appId": "com.amelosinteractive.snake",
+      "country": "es",
+      "key": "com.amelosinteractive.snake:es"
+    },
+    {
+      "appId": "com.supercell.clashofclans",
+      "country": "es",
+      "key": "com.supercell.clashofclans:es"
+    },
+    {
+      "appId": "com.chess",
+      "country": "es",
+      "key": "com.chess:es"
+    },
+    {
+      "appId": "com.tocaboca.tocalifeworld",
+      "country": "es",
+      "key": "com.tocaboca.tocalifeworld:es"
+    },
+    {
+      "appId": "com.roblox.client",
+      "country": "es",
+      "key": "com.roblox.client:es"
+    },
+    {
+      "appId": "com.joycastle.mergematch",
+      "country": "es",
+      "key": "com.joycastle.mergematch:es"
+    },
+    {
+      "appId": "com.scopely.monopolygo",
+      "country": "es",
+      "key": "com.scopely.monopolygo:es"
+    },
+    {
+      "appId": "com.rovio.baba",
+      "country": "es",
+      "key": "com.rovio.baba:es"
+    },
+    {
+      "appId": "com.playrix.fishdomdd.gplay",
+      "country": "es",
+      "key": "com.playrix.fishdomdd.gplay:es"
+    },
+    {
+      "appId": "io.voodoo.holeio",
+      "country": "es",
+      "key": "io.voodoo.holeio:es"
+    },
+    {
+      "appId": "com.movile.playkids.pkxd",
+      "country": "es",
+      "key": "com.movile.playkids.pkxd:es"
+    },
+    {
+      "appId": "com.ea.game.pvzfree_row",
+      "country": "es",
+      "key": "com.ea.game.pvzfree_row:es"
+    },
+    {
+      "appId": "com.supercell.hayday",
+      "country": "es",
+      "key": "com.supercell.hayday:es"
+    },
+    {
+      "appId": "com.g5e.sofplayground",
+      "country": "es",
+      "key": "com.g5e.sofplayground:es"
+    },
+    {
+      "appId": "com.JindoBlu.OfflineGames",
+      "country": "es",
+      "key": "com.JindoBlu.OfflineGames:es"
+    },
+    {
+      "appId": "com.firsttouchgames.dls7",
+      "country": "et",
+      "key": "com.firsttouchgames.dls7:et"
+    },
+    {
+      "appId": "com.movile.playkids.pkxd",
+      "country": "et",
+      "key": "com.movile.playkids.pkxd:et"
+    },
+    {
+      "appId": "com.tocaboca.tocalifeworld",
+      "country": "et",
+      "key": "com.tocaboca.tocalifeworld:et"
+    },
+    {
+      "appId": "com.zuuks.truck.simulator.ultimate",
+      "country": "et",
+      "key": "com.zuuks.truck.simulator.ultimate:et"
+    },
+    {
+      "appId": "com.lockwoodpublishing.avakinlife",
+      "country": "et",
+      "key": "com.lockwoodpublishing.avakinlife:et"
+    },
+    {
+      "appId": "com.pazugames.avatarworld",
+      "country": "et",
+      "key": "com.pazugames.avatarworld:et"
+    },
+    {
+      "appId": "es.socialpoint.DragonCity",
+      "country": "et",
+      "key": "es.socialpoint.DragonCity:et"
+    },
+    {
+      "appId": "com.trophygames.truckmanager",
+      "country": "et",
+      "key": "com.trophygames.truckmanager:et"
+    },
+    {
+      "appId": "com.tortuga.ava.sim.avaland.tale",
+      "country": "et",
+      "key": "com.tortuga.ava.sim.avaland.tale:et"
+    },
+    {
+      "appId": "com.supercell.clashofclans",
+      "country": "et",
+      "key": "com.supercell.clashofclans:et"
+    },
+    {
+      "appId": "com.heatherglade.idleguy",
+      "country": "et",
+      "key": "com.heatherglade.idleguy:et"
+    },
+    {
+      "appId": "com.epicgames.fortnite",
+      "country": "et",
+      "key": "com.epicgames.fortnite:et"
+    },
+    {
+      "appId": "com.aim.racing",
+      "country": "et",
+      "key": "com.aim.racing:et"
+    },
+    {
+      "appId": "com.ea.gp.fifamobile",
+      "country": "et",
+      "key": "com.ea.gp.fifamobile:et"
+    },
+    {
+      "appId": "com.paradyme.solarsmash",
+      "country": "et",
+      "key": "com.paradyme.solarsmash:et"
+    },
+    {
+      "appId": "com.supercell.hayday",
+      "country": "et",
+      "key": "com.supercell.hayday:et"
+    },
+    {
+      "appId": "com.playspare.supermarket.store.simulator",
+      "country": "et",
+      "key": "com.playspare.supermarket.store.simulator:et"
+    },
+    {
+      "appId": "jp.konami.pesam",
+      "country": "et",
+      "key": "jp.konami.pesam:et"
+    },
+    {
+      "appId": "com.WandaSoftware.TruckersofEurope3",
+      "country": "et",
+      "key": "com.WandaSoftware.TruckersofEurope3:et"
+    },
+    {
+      "appId": "com.sinyee.babybus.gameworld.design.home.friends.fun.life.story",
+      "country": "et",
+      "key": "com.sinyee.babybus.gameworld.design.home.friends.fun.life.story:et"
+    },
+    {
+      "appId": "com.candywriter.bitlife",
+      "country": "et",
+      "key": "com.candywriter.bitlife:et"
+    },
+    {
+      "appId": "com.turborocketgames.wildcraft",
+      "country": "et",
+      "key": "com.turborocketgames.wildcraft:et"
+    },
+    {
+      "appId": "com.lumber.inc",
+      "country": "et",
+      "key": "com.lumber.inc:et"
+    },
+    {
+      "appId": "com.skgames.trafficrider",
+      "country": "et",
+      "key": "com.skgames.trafficrider:et"
+    },
+    {
+      "appId": "com.biglime.cookingmadness",
+      "country": "et",
+      "key": "com.biglime.cookingmadness:et"
+    },
+    {
+      "appId": "com.luckyskeletonstudios.idlebanktycoon",
+      "country": "et",
+      "key": "com.luckyskeletonstudios.idlebanktycoon:et"
+    },
+    {
+      "appId": "com.sparklingsociety.cityisland5",
+      "country": "et",
+      "key": "com.sparklingsociety.cityisland5:et"
+    },
+    {
+      "appId": "com.maleo.bussimulatorid",
+      "country": "et",
+      "key": "com.maleo.bussimulatorid:et"
+    },
+    {
+      "appId": "io.supercent.pizzaidle",
+      "country": "et",
+      "key": "io.supercent.pizzaidle:et"
+    },
+    {
+      "appId": "com.geargames.aow",
+      "country": "fi",
+      "key": "com.geargames.aow:fi"
+    },
+    {
+      "appId": "com.supercell.clashofclans",
+      "country": "fi",
+      "key": "com.supercell.clashofclans:fi"
+    },
+    {
+      "appId": "com.igg.android.lordsmobile",
+      "country": "fi",
+      "key": "com.igg.android.lordsmobile:fi"
+    },
+    {
+      "appId": "com.supercell.clashroyale",
+      "country": "fi",
+      "key": "com.supercell.clashroyale:fi"
+    },
+    {
+      "appId": "com.napoleon.strategy.war.games",
+      "country": "fi",
+      "key": "com.napoleon.strategy.war.games:fi"
+    },
+    {
+      "appId": "com.mobile.legends",
+      "country": "fi",
+      "key": "com.mobile.legends:fi"
+    },
+    {
+      "appId": "com.mobilechess.gp",
+      "country": "fi",
+      "key": "com.mobilechess.gp:fi"
+    },
+    {
+      "appId": "com.gameloft.android.ANMP.GloftW2HM",
+      "country": "fi",
+      "key": "com.gameloft.android.ANMP.GloftW2HM:fi"
+    },
+    {
+      "appId": "com.demiseofnations.app.user.rom",
+      "country": "fi",
+      "key": "com.demiseofnations.app.user.rom:fi"
+    },
+    {
+      "appId": "com.riotgames.league.wildrift",
+      "country": "fi",
+      "key": "com.riotgames.league.wildrift:fi"
+    },
+    {
+      "appId": "com.geargames.warlegends.rts.strategy.game",
+      "country": "fi",
+      "key": "com.geargames.warlegends.rts.strategy.game:fi"
+    },
+    {
+      "appId": "org.imperiaonline.android.v6",
+      "country": "fi",
+      "key": "org.imperiaonline.android.v6:fi"
+    },
+    {
+      "appId": "com.lilithgame.roc.gp",
+      "country": "fi",
+      "key": "com.lilithgame.roc.gp:fi"
+    },
+    {
+      "appId": "com.riotgames.league.teamfighttactics",
+      "country": "fi",
+      "key": "com.riotgames.league.teamfighttactics:fi"
+    },
+    {
+      "appId": "com.totalbattle",
+      "country": "fi",
+      "key": "com.totalbattle:fi"
+    },
+    {
+      "appId": "com.gof.global",
+      "country": "fi",
+      "key": "com.gof.global:fi"
+    },
+    {
+      "appId": "com.run.tower.defense",
+      "country": "fi",
+      "key": "com.run.tower.defense:fi"
+    },
+    {
+      "appId": "air.com.midjiwan.polytopia",
+      "country": "fi",
+      "key": "air.com.midjiwan.polytopia:fi"
+    },
+    {
+      "appId": "com.supercell.boombeach",
+      "country": "fi",
+      "key": "com.supercell.boombeach:fi"
+    },
+    {
+      "appId": "com.igg.android.vikingriseglobal",
+      "country": "fi",
+      "key": "com.igg.android.vikingriseglobal:fi"
+    },
+    {
+      "appId": "com.proximabeta.aoemobile",
+      "country": "fi",
+      "key": "com.proximabeta.aoemobile:fi"
+    },
+    {
+      "appId": "games.vaveda.militaryoverturn",
+      "country": "fi",
+      "key": "games.vaveda.militaryoverturn:fi"
+    },
+    {
+      "appId": "com.worldwar2.strategygames.tacticsbattle",
+      "country": "fi",
+      "key": "com.worldwar2.strategygames.tacticsbattle:fi"
+    },
+    {
+      "appId": "com.worldwar2.strategygames.ww2.sd",
+      "country": "fi",
+      "key": "com.worldwar2.strategygames.ww2.sd:fi"
+    },
+    {
+      "appId": "com.topwar.gp",
+      "country": "fi",
+      "key": "com.topwar.gp:fi"
+    },
+    {
+      "appId": "com.doradogames.conflictnations.worldwar3",
+      "country": "fi",
+      "key": "com.doradogames.conflictnations.worldwar3:fi"
+    },
+    {
+      "appId": "com.snowprintstudios.tacticus",
+      "country": "fi",
+      "key": "com.snowprintstudios.tacticus:fi"
+    },
+    {
+      "appId": "com.ironhidegames.android.kingdomrush",
+      "country": "fi",
+      "key": "com.ironhidegames.android.kingdomrush:fi"
+    },
+    {
+      "appId": "com.dts.freefireth",
+      "country": "fj",
+      "key": "com.dts.freefireth:fj"
+    },
+    {
+      "appId": "com.generagames.resistance",
+      "country": "fj",
+      "key": "com.generagames.resistance:fj"
+    },
+    {
+      "appId": "com.dts.freefiremax",
+      "country": "fj",
+      "key": "com.dts.freefiremax:fj"
+    },
+    {
+      "appId": "com.nekki.shadowfightarena",
+      "country": "fj",
+      "key": "com.nekki.shadowfightarena:fj"
+    },
+    {
+      "appId": "com.activision.callofduty.shooter",
+      "country": "fj",
+      "key": "com.activision.callofduty.shooter:fj"
+    },
+    {
+      "appId": "com.nekki.shadowfight3",
+      "country": "fj",
+      "key": "com.nekki.shadowfight3:fj"
+    },
+    {
+      "appId": "com.proximabeta.mf.uamo",
+      "country": "fj",
+      "key": "com.proximabeta.mf.uamo:fj"
+    },
+    {
+      "appId": "net.wargaming.wot.blitz",
+      "country": "fj",
+      "key": "net.wargaming.wot.blitz:fj"
+    },
+    {
+      "appId": "com.tencent.ig",
+      "country": "fj",
+      "key": "com.tencent.ig:fj"
+    },
+    {
+      "appId": "com.mobile.legends",
+      "country": "fj",
+      "key": "com.mobile.legends:fj"
+    },
+    {
+      "appId": "com.miraclegames.farlight84",
+      "country": "fj",
+      "key": "com.miraclegames.farlight84:fj"
+    },
+    {
+      "appId": "com.gameloft.android.ANMP.GloftFWHM",
+      "country": "fj",
+      "key": "com.gameloft.android.ANMP.GloftFWHM:fj"
+    },
+    {
+      "appId": "com.AlfaBravo.CombatMaster",
+      "country": "fj",
+      "key": "com.AlfaBravo.CombatMaster:fj"
+    },
+    {
+      "appId": "com.pubg.newstate",
+      "country": "fj",
+      "key": "com.pubg.newstate:fj"
+    },
+    {
+      "appId": "com.gameloft.android.ANMP.GloftOLHM",
+      "country": "fj",
+      "key": "com.gameloft.android.ANMP.GloftOLHM:fj"
+    },
+    {
+      "appId": "com.axlebolt.standoff2",
+      "country": "fj",
+      "key": "com.axlebolt.standoff2:fj"
+    },
+    {
+      "appId": "com.starplay.spider.fighter.openworld",
+      "country": "fj",
+      "key": "com.starplay.spider.fighter.openworld:fj"
+    },
+    {
+      "appId": "com.supercell.brawlstars",
+      "country": "fj",
+      "key": "com.supercell.brawlstars:fj"
+    },
+    {
+      "appId": "com.kitkagames.fallbuddies",
+      "country": "fj",
+      "key": "com.kitkagames.fallbuddies:fj"
+    },
+    {
+      "appId": "com.edkongames.ww2",
+      "country": "fj",
+      "key": "com.edkongames.ww2:fj"
+    },
+    {
+      "appId": "com.ta.strike.ops",
+      "country": "fj",
+      "key": "com.ta.strike.ops:fj"
+    },
+    {
+      "appId": "com.edkongames.mobs",
+      "country": "fj",
+      "key": "com.edkongames.mobs:fj"
+    },
+    {
+      "appId": "com.tencent.igfit",
+      "country": "fj",
+      "key": "com.tencent.igfit:fj"
+    },
+    {
+      "appId": "com.imangi.templerun2",
+      "country": "fj",
+      "key": "com.imangi.templerun2:fj"
+    },
+    {
+      "appId": "com.mgs.sniper1",
+      "country": "fj",
+      "key": "com.mgs.sniper1:fj"
+    },
+    {
+      "appId": "com.gameloft.android.ANMP.GloftM5HM",
+      "country": "fj",
+      "key": "com.gameloft.android.ANMP.GloftM5HM:fj"
+    },
+    {
+      "appId": "com.fingersoft.hcr2",
+      "country": "fk",
+      "key": "com.fingersoft.hcr2:fk"
+    },
+    {
+      "appId": "com.easygames.race",
+      "country": "fk",
+      "key": "com.easygames.race:fk"
+    },
+    {
+      "appId": "com.fingersoft.hillclimb",
+      "country": "fk",
+      "key": "com.fingersoft.hillclimb:fk"
+    },
+    {
+      "appId": "com.skgames.trafficrider",
+      "country": "fk",
+      "key": "com.skgames.trafficrider:fk"
+    },
+    {
+      "appId": "com.CarXTech.highWay",
+      "country": "fk",
+      "key": "com.CarXTech.highWay:fk"
+    },
+    {
+      "appId": "com.gameloft.anmp.disney.speedstorm",
+      "country": "fk",
+      "key": "com.gameloft.anmp.disney.speedstorm:fk"
+    },
+    {
+      "appId": "com.vectorunit.cobalt.googleplay",
+      "country": "fk",
+      "key": "com.vectorunit.cobalt.googleplay:fk"
+    },
+    {
+      "appId": "com.skgames.trafficracer",
+      "country": "fk",
+      "key": "com.skgames.trafficracer:fk"
+    },
+    {
+      "appId": "com.budgestudios.googleplay.HotWheelsUnlimited",
+      "country": "fk",
+      "key": "com.budgestudios.googleplay.HotWheelsUnlimited:fk"
+    },
+    {
+      "appId": "com.hutchgames.formularacing",
+      "country": "fk",
+      "key": "com.hutchgames.formularacing:fk"
+    },
+    {
+      "appId": "com.topfreegames.bikeracefreeworld",
+      "country": "fk",
+      "key": "com.topfreegames.bikeracefreeworld:fk"
+    },
+    {
+      "appId": "com.carxtech.carxdr2",
+      "country": "fk",
+      "key": "com.carxtech.carxdr2:fk"
+    },
+    {
+      "appId": "com.imayi.carracinggo",
+      "country": "fk",
+      "key": "com.imayi.carracinggo:fk"
+    },
+    {
+      "appId": "com.pixeldev.APEXRacers",
+      "country": "fk",
+      "key": "com.pixeldev.APEXRacers:fk"
+    },
+    {
+      "appId": "com.tiramisu.driftmax2",
+      "country": "fk",
+      "key": "com.tiramisu.driftmax2:fk"
+    },
+    {
+      "appId": "com.dirtybit.fire",
+      "country": "fk",
+      "key": "com.dirtybit.fire:fk"
+    },
+    {
+      "appId": "game.revani.racemaxpro",
+      "country": "fk",
+      "key": "game.revani.racemaxpro:fk"
+    },
+    {
+      "appId": "com.budgestudios.googleplay.BudgeRacing",
+      "country": "fk",
+      "key": "com.budgestudios.googleplay.BudgeRacing:fk"
+    },
+    {
+      "appId": "com.StudioFurukawa.PixelCarRacer",
+      "country": "fk",
+      "key": "com.StudioFurukawa.PixelCarRacer:fk"
+    },
+    {
+      "appId": "com.vectorunit.purple.googleplay",
+      "country": "fk",
+      "key": "com.vectorunit.purple.googleplay:fk"
+    },
+    {
+      "appId": "com.dodreams.driveahead",
+      "country": "fk",
+      "key": "com.dodreams.driveahead:fk"
+    },
+    {
+      "appId": "com.halfbrick.aeroracer",
+      "country": "fk",
+      "key": "com.halfbrick.aeroracer:fk"
+    },
+    {
+      "appId": "com.hutchgames.rebelracing",
+      "country": "fk",
+      "key": "com.hutchgames.rebelracing:fk"
+    },
+    {
+      "appId": "com.rockhead.starlit.kartracing",
+      "country": "fk",
+      "key": "com.rockhead.starlit.kartracing:fk"
+    },
+    {
+      "appId": "com.magisterapp.carsforkids",
+      "country": "fk",
+      "key": "com.magisterapp.carsforkids:fk"
+    },
+    {
+      "appId": "com.grandchelem.racing",
+      "country": "fk",
+      "key": "com.grandchelem.racing:fk"
+    },
+    {
+      "appId": "com.ketchapp.rider",
+      "country": "fk",
+      "key": "com.ketchapp.rider:fk"
+    },
+    {
+      "appId": "com.ketchapp.rider.evolution.world.race.car.bike.flip",
+      "country": "fk",
+      "key": "com.ketchapp.rider.evolution.world.race.car.bike.flip:fk"
+    },
+    {
+      "appId": "com.pocketchamps.game",
+      "country": "fk",
+      "key": "com.pocketchamps.game:fk"
+    },
+    {
+      "appId": "com.TDF.GTM",
+      "country": "fk",
+      "key": "com.TDF.GTM:fk"
+    },
+    {
+      "appId": "com.heliogames.westland",
+      "country": "fm",
+      "key": "com.heliogames.westland:fm"
+    },
+    {
+      "appId": "com.roblox.client",
+      "country": "fm",
+      "key": "com.roblox.client:fm"
+    },
+    {
+      "appId": "puzzle.merge.adventure",
+      "country": "fm",
+      "key": "puzzle.merge.adventure:fm"
+    },
+    {
+      "appId": "com.gameloft.android.ANMP.GloftGGHM",
+      "country": "fm",
+      "key": "com.gameloft.android.ANMP.GloftGGHM:fm"
+    },
+    {
+      "appId": "com.miHoYo.GenshinImpact",
+      "country": "fm",
+      "key": "com.miHoYo.GenshinImpact:fm"
+    },
+    {
+      "appId": "com.Earthkwak.Platformer",
+      "country": "fm",
+      "key": "com.Earthkwak.Platformer:fm"
+    },
+    {
+      "appId": "com.renderedideas.jungleadventures3",
+      "country": "fm",
+      "key": "com.renderedideas.jungleadventures3:fm"
+    },
+    {
+      "appId": "com.battleon.aq3d",
+      "country": "fm",
+      "key": "com.battleon.aq3d:fm"
+    },
+    {
+      "appId": "com.theguligames.landsofadventure",
+      "country": "fm",
+      "key": "com.theguligames.landsofadventure:fm"
+    },
+    {
+      "appId": "com.volcanoforce.lost.global",
+      "country": "fm",
+      "key": "com.volcanoforce.lost.global:fm"
+    },
+    {
+      "appId": "com.tohsoft.arashi.ninja.shadow",
+      "country": "fm",
+      "key": "com.tohsoft.arashi.ninja.shadow:fm"
+    },
+    {
+      "appId": "com.halfbrick.bluey",
+      "country": "fm",
+      "key": "com.halfbrick.bluey:fm"
+    },
+    {
+      "appId": "com.plarium.blast",
+      "country": "fm",
+      "key": "com.plarium.blast:fm"
+    },
+    {
+      "appId": "com.turborocketgames.wildcraft",
+      "country": "fm",
+      "key": "com.turborocketgames.wildcraft:fm"
+    },
+    {
+      "appId": "com.epicgames.fortnite",
+      "country": "fm",
+      "key": "com.epicgames.fortnite:fm"
+    },
+    {
+      "appId": "com.kurogame.wutheringwaves.global",
+      "country": "fm",
+      "key": "com.kurogame.wutheringwaves.global:fm"
+    },
+    {
+      "appId": "com.tinyco.potter",
+      "country": "fm",
+      "key": "com.tinyco.potter:fm"
+    },
+    {
+      "appId": "com.gamegos.adventure.bay.paradise.farm",
+      "country": "fm",
+      "key": "com.gamegos.adventure.bay.paradise.farm:fm"
+    },
+    {
+      "appId": "com.ffsvideogames.aab.eor4f2p",
+      "country": "fm",
+      "key": "com.ffsvideogames.aab.eor4f2p:fm"
+    },
+    {
+      "appId": "com.g5e.homicidesquadpg.android",
+      "country": "fm",
+      "key": "com.g5e.homicidesquadpg.android:fm"
+    },
+    {
+      "appId": "com.halfbrick.dantheman",
+      "country": "fm",
+      "key": "com.halfbrick.dantheman:fm"
+    },
+    {
+      "appId": "com.playrix.manormatters",
+      "country": "fm",
+      "key": "com.playrix.manormatters:fm"
+    },
+    {
+      "appId": "com.ubisoft.princeofpersia.thelostcrown.mobile.action.adventure.platform",
+      "country": "fm",
+      "key": "com.ubisoft.princeofpersia.thelostcrown.mobile.action.adventure.platform:fm"
+    },
+    {
+      "appId": "com.userjoy.fsm",
+      "country": "eh",
+      "key": "com.userjoy.fsm:eh"
+    },
+    {
+      "appId": "com.chuanglian.sgfml",
+      "country": "eh",
+      "key": "com.chuanglian.sgfml:eh"
+    },
+    {
+      "appId": "com.highbrow.games.tki",
+      "country": "eh",
+      "key": "com.highbrow.games.tki:eh"
+    },
+    {
+      "appId": "com.zhsg.gp.tw",
+      "country": "eh",
+      "key": "com.zhsg.gp.tw:eh"
+    },
+    {
+      "appId": "ximi.and.sg2.w.gp",
+      "country": "eh",
+      "key": "ximi.and.sg2.w.gp:eh"
+    },
+    {
+      "appId": "com.RuminaStudio.EscapeMagicWorld",
+      "country": "eh",
+      "key": "com.RuminaStudio.EscapeMagicWorld:eh"
+    },
+    {
+      "appId": "com.deanchew.noent",
+      "country": "eh",
+      "key": "com.deanchew.noent:eh"
+    },
+    {
+      "appId": "com.direwolfdigital.Phoenix",
+      "country": "eh",
+      "key": "com.direwolfdigital.Phoenix:eh"
+    },
+    {
+      "appId": "com.eastudios.cardsclub",
+      "country": "eh",
+      "key": "com.eastudios.cardsclub:eh"
+    },
+    {
+      "appId": "com.ulkagames.twentynine",
+      "country": "eh",
+      "key": "com.ulkagames.twentynine:eh"
+    },
+    {
+      "appId": "com.mattel163.phase10",
+      "country": "eh",
+      "key": "com.mattel163.phase10:eh"
+    },
+    {
+      "appId": "com.jeremy.app",
+      "country": "eh",
+      "key": "com.jeremy.app:eh"
+    },
+    {
+      "appId": "com.kwalee.wantedgp",
+      "country": "eh",
+      "key": "com.kwalee.wantedgp:eh"
+    },
+    {
+      "appId": "com.feralinteractive.gridautosport_edition_android",
+      "country": "eh",
+      "key": "com.feralinteractive.gridautosport_edition_android:eh"
+    },
+    {
+      "appId": "com.soloforge.madpursuit",
+      "country": "eh",
+      "key": "com.soloforge.madpursuit:eh"
+    },
+    {
+      "appId": "com.kimgoc.gridofchange",
+      "country": "eh",
+      "key": "com.kimgoc.gridofchange:eh"
+    },
+    {
+      "appId": "com.sablostudio.oil.mining",
+      "country": "eh",
+      "key": "com.sablostudio.oil.mining:eh"
+    },
+    {
+      "appId": "com.brewgames.oiltycoonidle",
+      "country": "eh",
+      "key": "com.brewgames.oiltycoonidle:eh"
+    },
+    {
+      "appId": "com.Blingames.MotelManagementSimulator",
+      "country": "eh",
+      "key": "com.Blingames.MotelManagementSimulator:eh"
+    },
+    {
+      "appId": "com.landman.simulator",
+      "country": "eh",
+      "key": "com.landman.simulator:eh"
+    },
+    {
+      "appId": "biz.petrolcompany",
+      "country": "eh",
+      "key": "biz.petrolcompany:eh"
+    },
+    {
+      "appId": "com.skyboundapp",
+      "country": "eh",
+      "key": "com.skyboundapp:eh"
+    },
+    {
+      "appId": "com.Astralium.SkyboundOnlyUp",
+      "country": "eh",
+      "key": "com.Astralium.SkyboundOnlyUp:eh"
+    },
+    {
+      "appId": "com.skybound.app",
+      "country": "eh",
+      "key": "com.skybound.app:eh"
+    },
+    {
+      "appId": "com.handrowstudio.planesim",
+      "country": "eh",
+      "key": "com.handrowstudio.planesim:eh"
+    },
+    {
+      "appId": "com.xplay.skyclimber",
+      "country": "eh",
+      "key": "com.xplay.skyclimber:eh"
+    },
+    {
+      "appId": "com.etermax.trivialadder",
+      "country": "eh",
+      "key": "com.etermax.trivialadder:eh"
+    },
+    {
+      "appId": "com.trivia.star.android",
+      "country": "eh",
+      "key": "com.trivia.star.android:eh"
+    },
+    {
+      "appId": "com.etermax.trivia.preguntados2",
+      "country": "eh",
+      "key": "com.etermax.trivia.preguntados2:eh"
+    },
+    {
+      "appId": "net.smileandlearn.familytrivia",
+      "country": "eh",
+      "key": "net.smileandlearn.familytrivia:eh"
+    },
+    {
+      "appId": "com.severex.quiz.trivia.riddles.puzzles",
+      "country": "eh",
+      "key": "com.severex.quiz.trivia.riddles.puzzles:eh"
+    },
+    {
+      "appId": "com.CrashTime.BeamDriveCarCrash",
+      "country": "eh",
+      "key": "com.CrashTime.BeamDriveCarCrash:eh"
+    },
+    {
+      "appId": "com.honanStudio.driveX",
+      "country": "eh",
+      "key": "com.honanStudio.driveX:eh"
+    },
+    {
+      "appId": "com.google.android.youtube",
+      "country": "eh",
+      "key": "com.google.android.youtube:eh"
+    },
+    {
+      "appId": "com.google.android.googlequicksearchbox",
+      "country": "eh",
+      "key": "com.google.android.googlequicksearchbox:eh"
+    },
+    {
+      "appId": "com.matchxgame.arrowsaway.com",
+      "country": "eh",
+      "key": "com.matchxgame.arrowsaway.com:eh"
+    },
+    {
+      "appId": "com.lioncube.arrowrescue.princessescape",
+      "country": "eh",
+      "key": "com.lioncube.arrowrescue.princessescape:eh"
+    },
+    {
+      "appId": "arrowpuzzle.puzzlegame.arrowsescape",
+      "country": "eh",
+      "key": "arrowpuzzle.puzzlegame.arrowsescape:eh"
+    },
+    {
+      "appId": "com.codavix.solution.arrowpuzzle",
+      "country": "eh",
+      "key": "com.codavix.solution.arrowpuzzle:eh"
+    },
+    {
+      "appId": "com.dahandv.arrow",
+      "country": "eh",
+      "key": "com.dahandv.arrow:eh"
+    },
+    {
+      "appId": "com.ymobidev.arrowtact",
+      "country": "eh",
+      "key": "com.ymobidev.arrowtact:eh"
+    },
+    {
+      "appId": "arrow.unjam3d.release.out.logic.puzzle",
+      "country": "eh",
+      "key": "arrow.unjam3d.release.out.logic.puzzle:eh"
+    },
+    {
+      "appId": "com.sublevelgames.arrowescape3d",
+      "country": "eh",
+      "key": "com.sublevelgames.arrowescape3d:eh"
+    },
+    {
+      "appId": "com.imsa.arrowescape",
+      "country": "eh",
+      "key": "com.imsa.arrowescape:eh"
+    },
+    {
+      "appId": "com.keepitminimal.arrowescape3d",
+      "country": "eh",
+      "key": "com.keepitminimal.arrowescape3d:eh"
+    },
+    {
+      "appId": "com.learninga_z.onyourown",
+      "country": "eh",
+      "key": "com.learninga_z.onyourown:eh"
+    },
+    {
+      "appId": "org.khankids.android",
+      "country": "eh",
+      "key": "org.khankids.android:eh"
+    },
+    {
+      "appId": "com.vgminds.funzooly",
+      "country": "eh",
+      "key": "com.vgminds.funzooly:eh"
+    },
+    {
+      "appId": "com.Robotgalaxykids.ga2",
+      "country": "eh",
+      "key": "com.Robotgalaxykids.ga2:eh"
+    },
+    {
+      "appId": "com.rvappstudios.baby.toddler.kids.games.learning.activity",
+      "country": "eh",
+      "key": "com.rvappstudios.baby.toddler.kids.games.learning.activity:eh"
+    },
+    {
+      "appId": "ru.skillcap.backgammon",
+      "country": "eh",
+      "key": "ru.skillcap.backgammon:eh"
+    },
+    {
+      "appId": "com.zynga.backgammonplus",
+      "country": "eh",
+      "key": "com.zynga.backgammonplus:eh"
+    },
+    {
+      "appId": "com.WhatWapp.Backgammon.Multiplayer",
+      "country": "eh",
+      "key": "com.WhatWapp.Backgammon.Multiplayer:eh"
+    },
+    {
+      "appId": "com.tavla5",
+      "country": "eh",
+      "key": "com.tavla5:eh"
+    },
+    {
+      "appId": "com.orodragon.bgking",
+      "country": "eh",
+      "key": "com.orodragon.bgking:eh"
     }
   ]
 }
